@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+deepagents
+tavily-python
+python-dotenv
+flask
+sentence-transformers
